@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhythm-forge"
+version = "0.1.0"
+description = "Euclidean rhythm + polyrhythm toolkit: Bjorklund patterns, clave library, swing/humanize timing, WAV rendering, onset analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+rhythm-forge = "rhythm_forge.cli:main"
+
+[tool.setuptools]
+packages = ["rhythm_forge"]
